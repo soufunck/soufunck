@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/soufunck/portfolio/main/imagens/profile.jpg" alt="João Pedro" width="144" />
   <h1>Olá, eu sou João Pedro 👋</h1>
   <p><strong>Desenvolvedor Full Stack</strong></p>
   <p>Aplicações web e mobile · Sistemas de gestão · Integrações</p>
