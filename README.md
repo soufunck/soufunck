@@ -1,9 +1,12 @@
 <div align="center">
-  <img src="imagens/profile.jpg" alt="João Pedro" width="144" />
+  <img src="https://raw.githubusercontent.com/soufunck/portfolio/main/imagens/profile.jpg" alt="João Pedro" width="144" />
   <h1>Olá, eu sou João Pedro 👋</h1>
   <p><strong>Desenvolvedor Full Stack</strong></p>
   <p>Aplicações web e mobile · Sistemas de gestão · Integrações</p>
   <p>
+    <a href="https://soufunck.github.io/portfolio/">
+      <img src="https://img.shields.io/badge/Portf%C3%B3lio-7D5FFF?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Portfólio online" />
+    </a>
     <a href="https://github.com/soufunck">
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
     </a>
@@ -19,7 +22,7 @@
 ## 👨‍💻 Sobre mim
 Sou desenvolvedor Full Stack do Rio Grande do Sul, Brasil. Desenvolvo aplicações web e mobile, sistemas e integrações voltadas a necessidades reais de pessoas e equipes.
 
-Gosto de entender o problema antes de definir a solução, com atenção à usabilidade, organização e manutenção do software. Comecei a estudar programação em 2020, criando bots para Discord; desde então, venho explorando diferentes formas de transformar ideias em ferramentas úteis.
+Gosto de entender o problema antes de definir a solução, com atenção à usabilidade, organização e manutenção do software. Comecei a estudar programação em 2020, criando bots para Discord. Desde então, venho explorando diferentes formas de transformar ideias em ferramentas úteis.
 
 ## 🛠️ Tecnologias
 Tecnologias presentes no meu portfólio e nos projetos que desenvolvi:
@@ -40,4 +43,37 @@ Tecnologias presentes no meu portfólio e nos projetos que desenvolvi:
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
 </p>
 
-**Outras ferramentas e bibliotecas utilizadas em projetos:** Tailwind CSS, Axios, Leaflet, JWT, Multer, SheetJS, `xlsx-js-style`, Chrome Extension API, Chrome Storage API e Bootstrap Icons.
+### Bibliotecas, APIs e ferramentas
+
+<p>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
+  <img src="https://img.shields.io/badge/Leaflet-199900?style=for-the-badge&logo=leaflet&logoColor=white" alt="Leaflet" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Multer-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Multer" />
+  <img src="https://img.shields.io/badge/SheetJS-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="SheetJS" />
+  <img src="https://img.shields.io/badge/xlsx--js--style-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="xlsx-js-style" />
+  <img src="https://img.shields.io/badge/Chrome_Extension_API-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extension API" />
+  <img src="https://img.shields.io/badge/Chrome_Storage_API-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Storage API" />
+  <img src="https://img.shields.io/badge/Bootstrap_Icons-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap Icons" />
+  <img src="https://img.shields.io/badge/Discord.js-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.js" />
+</p>
+
+## 🚀 Projetos em destaque
+
+### Sistemas e aplicações
+- **VPU Auxiliar** — aplicativo mobile para apoiar técnicos de campo com ordens de serviço, checklists e registros de execução.
+- **Painel Auxiliar** — painel web e API que conectam o app a dados e serviços do IXC Soft e Opa! Suite. Detalhes corporativos e acesso aos sistemas internos não são publicados.
+- **Opa! Suite — Sucesso do Cliente** — plataforma interna para centralizar informações, acompanhar interações e apoiar a gestão do atendimento.
+- **Educa VPU** — plataforma de educação corporativa para organizar cursos, vídeos e treinamentos.
+- **Filtro de O.S** — ferramenta web para ler, organizar, revisar e exportar dados de planilhas.
+- **Atalhos de texto** — extensão para Chrome que expande códigos curtos em textos reutilizáveis.
+
+### Projetos públicos
+- [Gimenis ADV](https://www.gimenis.adv.br/) — site institucional.
+- [Blackout LP](https://soufunck.github.io/blackout-landing-page/) — landing page.
+- [DevLink](https://soufunck.github.io/devlinks/) — projeto da Rocketseat voltado à apresentação de habilidades.
+
+## 🌐 Portfólio
+
+Veja o [portfólio online](https://soufunck.github.io/portfolio/) para conhecer as demonstrações públicas. Os projetos corporativos são apresentados aqui em alto nível, sem expor aplicações ou sistemas internos.
